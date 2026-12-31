@@ -117,7 +117,6 @@ public:
             {
                 hash[s[l] - 'A']--;
                 l++;
-                maxVal = maxi(hash);
             }
 
             if(r - l + 1 - maxVal <= k) chmax(maxLen, r - l + 1);
