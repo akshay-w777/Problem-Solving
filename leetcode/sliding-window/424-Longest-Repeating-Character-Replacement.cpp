@@ -113,7 +113,7 @@ public:
 
             int maxVal = maxi(hash);
 
-            while(r - l + 1 - maxVal > k)
+            if(r - l + 1 - maxVal > k)
             {
                 hash[s[l] - 'A']--;
                 l++;
