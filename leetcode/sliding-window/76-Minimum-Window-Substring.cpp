@@ -136,9 +136,7 @@ public:
             l++; r++;
             cnt = 1;
         }
-
-        if(stIndex == -1) return "";
         
-        return s.substr(stIndex, minLen);
+        return (stIndex == -1) ? "" : s.substr(stIndex, minLen);
     }
 };
