@@ -94,21 +94,17 @@ public:
     int miceAndCheese(vector<int>& reward1, vector<int>& reward2, int k) {
         
         int n = sz(reward1), ans = 0;
-        vi mouse1, mouse2;
-        
+        vi gain(n);
+
         f0(i, n)
         {
-            ans += min(reward1[i], reward2[i]);
-
-            if(reward1[i] >= reward2[i]) mouse1.pb(reward1[i] - reward2[i]);
-            else mouse2.pb(reward2[i] - reward1[i]);
+            ans += reward2[i];
+            gain[i] = (reward1[i] - reward2[i]);
         }
 
-        rsrt(mouse1);
-        rsrt(mouse2);
+        rsrt(gain);
 
-        for(int i = 0; i < k && i < mouse1.size(); i++) ans += mouse1[i];
-        for(int i = 0; i < n - k && i < mouse2.size(); i++) ans += mouse2[i];
+        f0(i, k) ans += gain[i];
 
         return ans;
     }
