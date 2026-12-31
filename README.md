@@ -7,7 +7,7 @@
 
 Synced automatically by SolveBase.
 
-**Total solved: 2**
+**Total solved: 3**
 
 ## Codeforces
 
@@ -24,11 +24,12 @@ Solutions by [akshayy.w777](https://codeforces.com/profile/akshayy.w777), organi
 
 Solutions organized by primary topic folder.
 
-**Solved: 2**
+**Solved: 3**
 
 | Topic | Solved |
 | --- | --- |
 | [dynamic-programming](./leetcode/dynamic-programming) | 1 |
+| [hash-table](./leetcode/hash-table) | 1 |
 | [sliding-window](./leetcode/sliding-window) | 1 |
 
 
