@@ -103,7 +103,7 @@ bool chmax(T &a, const T &b)
 class Solution {
 public:
     int characterReplacement(string s, int k) {
-        int n = sz(s), maxLen = 0;
+        int n = sz(s), maxLen = 0, maxVal = 0;
         vi hash(26, 0);
         int l = 0, r = 0;
 
@@ -111,7 +111,7 @@ public:
         {
             hash[s[r] - 'A']++;
 
-            int maxVal = maxi(hash);
+            chmax(maxVal, hash[s[r] - 'A']);
 
             if(r - l + 1 - maxVal > k)
             {
