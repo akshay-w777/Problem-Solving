@@ -103,47 +103,42 @@ public:
         int n = sz(s), k = sz(t);
         if(k > n) return "";
 
-        int l = 0, r = 0, x = -1, y = -1;
+        int l = 0, r = 0, stIndex = -1;
         int cnt = k, minLen = INT_MAX;
 
         vi hash(256,0);
         each(x, t) hash[x]++;
 
-        vi hash2(256, 0);
-
         while(r < n) 
         {
             while(r < n && cnt != 0)
             {
-                if(hash[s[r]] != 0 && hash2[s[r]] < hash[s[r]]) cnt--;
-                hash2[s[r]]++;
+                if(hash[s[r]] > 0) cnt--;
+                hash[s[r]]--;
                 if(cnt != 0) r++;
             }
 
             if(cnt != 0) break;
 
-            while(true)
+            while(hash[s[l]] != 0)
             {
-                if(hash[s[l]] != 0 && hash[s[l]] == hash2[s[l]]) break;
-                hash2[s[l]]--;
+                hash[s[l]]++;
                 l++;
             }
 
             if(r - l + 1 < minLen)
             {
-                x = l, y = r;
+                stIndex = l;
                 minLen = r - l + 1;
             }
 
-            hash2[s[l]]--;
+            hash[s[l]]++;
             l++; r++;
             cnt = 1;
         }
 
-        if(x == -1) return "";
+        if(stIndex == -1) return "";
         
-        string ans;
-        fx(i, x, y+1) ans.pb(s[i]);
-        return ans;
+        return s.substr(stIndex, minLen);
     }
 };
