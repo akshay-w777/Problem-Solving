@@ -28,11 +28,9 @@ Solutions organized by primary topic folder.
 
 | Topic | Solved |
 | --- | --- |
-| [array](./leetcode/array) | 1 |
-| [binary-search](./leetcode/binary-search) | 1 |
 | [dynamic-programming](./leetcode/dynamic-programming) | 1 |
-| [hash-table](./leetcode/hash-table) | 1 |
-| [heap-priority-queue](./leetcode/heap-priority-queue) | 1 |
+| [hash-table](./leetcode/hash-table) | 2 |
+| [sliding-window](./leetcode/sliding-window) | 2 |
 
 
 ## CSES
@@ -68,5 +66,5 @@ Solutions organized by difficulty level.
 | — | 0 |
 
 
-_Last updated: 2027-01-01_
+_Last updated: 2027-01-02_
 <!-- /cf-sync -->
